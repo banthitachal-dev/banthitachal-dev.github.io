@@ -1,4 +1,3 @@
-
 # Computer Virus
 ![Computer Virus](https://img.shields.io/badge/Computer_Virus-Cybersecurity-blue)
 
