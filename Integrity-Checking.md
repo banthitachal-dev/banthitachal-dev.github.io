@@ -32,7 +32,7 @@ Hello Linux
 sha256sum banthita.txt
 ```
 
-**Output:** ค่า Hash ก่อนแก้ไข (บันทึกจากหน้าจอทดลอง)
+**Output:** e146847ece1962adcf2bf2ef6f68b8e9a8c97195ea7d43f93b5cfe5df4240d58
 
 ### 4. Modify the file
 เพิ่มข้อความ I love cat เข้าไปในไฟล์
@@ -61,10 +61,10 @@ I love cat
 sha256sum banthita.txt
 ```
 
-**Output:** ค่า Hash หลังแก้ไข (บันทึกจากหน้าจอทดลอง)
+**Output:** 1ca7f1c3af0962e22f6ee306359e87ef7276f5ef4c626e80abdc9aa888a61d07
 
-## Conclusion
+## ภาพแคปหน้าจอ
 
-After modifying the file, the SHA-256 hash value changes. This demonstrates that SHA-256 can be used to verify file integrity and detect modifications to file content.
+![My Integrity Checking](intrgrity.png)
 
 
