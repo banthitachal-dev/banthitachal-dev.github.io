@@ -1,5 +1,6 @@
 # 👩‍💻 My Portfolio
 
+![Banthtia](Ban12.png)
 Hi! I'm a third-year Computer Science student at Kasetsart University, Sriracha Campus, Faculty of Science.
 
 I am interested in software development, web development, and technology. I enjoy learning new technologies and developing projects that help solve real-world problems.
