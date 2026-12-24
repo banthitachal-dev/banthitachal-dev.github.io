@@ -2,8 +2,9 @@
 
 ![Banthtia](Ban12.jpeg)
 Hi! I'm a third-year Computer Science student at Kasetsart University, Sriracha Campus, Faculty of Science.
-
-I am interested in software development, web development, and technology. I enjoy learning new technologies and developing projects that help solve real-world problems.
+- Name : Banthita Chalerm
+- Age : 21
+- Student ID : 6730200201
 
 ---
 
@@ -28,18 +29,6 @@ I am interested in software development, web development, and technology. I enjo
 | Tools | Git, GitHub, VS Code, pgAdmin |
 | Other Skills | Microsoft Office, Problem Solving |
 
-
-### 3. Personal Portfolio Website
-
-A personal portfolio website developed to practice frontend development.
-
-**Technologies:**
-- Vue.js
-- JSON Server
-- HTML
-- CSS
-- JavaScript
-
 ---
 
 ## 🌱 Currently Learning
@@ -54,10 +43,7 @@ A personal portfolio website developed to practice frontend development.
 
 ## 📫 Contact Me
 
-- Email: [Your Email]
-- GitHub: [Your GitHub Profile]
-- LinkedIn: [Your LinkedIn Profile]
-
+- Email: banthita0210@gmail.com
 ---
 
 ⭐ Thank you for visiting my portfolio!
