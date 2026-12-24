@@ -12,7 +12,7 @@ Hi! I'm a third-year Computer Science student at Kasetsart University, Sriracha 
 
 **Kasetsart University, Sriracha Campus**
 
-- Faculty of Science
+- Major: Computer Science
 - Bachelor's Degree in Science
 - Third-year Student
 
